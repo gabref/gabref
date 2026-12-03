@@ -7,21 +7,21 @@
 <text x="24" y="33" class="accent eyebrow">CODE / LANGUAGES</text>
 <text x="24" y="69" class="heading">What I build with</text>
 <text x="24" y="93" class="muted" font-size="13">110 owned repositories · public + private</text>
-<defs><clipPath id="left-bar"><rect x="24" y="115" width="352" height="12" rx="6"/></clipPath></defs><rect x="24.00" y="115" width="100.69" height="12" fill="#DEA584" clip-path="url(#left-bar)"/>
+<defs><clipPath id="left-bar"><rect x="24" y="115" width="352" height="12" rx="6"/></clipPath></defs><rect x="24.00" y="115" width="100.00" height="12" fill="#DEA584" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="164" r="4" fill="#DEA584"/><text x="42" y="169" font-size="16">Rust</text>
-<text x="376" y="169" text-anchor="end" class="muted" font-size="15">28.6%</text><rect x="124.69" y="115" width="76.99" height="12" fill="#F2D96B" clip-path="url(#left-bar)"/>
+<text x="376" y="169" text-anchor="end" class="muted" font-size="15">28.4%</text><rect x="124.00" y="115" width="78.81" height="12" fill="#F2D96B" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="196" r="4" fill="#F2D96B"/><text x="42" y="201" font-size="16">JavaScript</text>
-<text x="376" y="201" text-anchor="end" class="muted" font-size="15">21.9%</text><rect x="201.68" y="115" width="72.79" height="12" fill="#60A5FA" clip-path="url(#left-bar)"/>
+<text x="376" y="201" text-anchor="end" class="muted" font-size="15">22.4%</text><rect x="202.81" y="115" width="72.29" height="12" fill="#60A5FA" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="228" r="4" fill="#60A5FA"/><text x="42" y="233" font-size="16">TypeScript</text>
-<text x="376" y="233" text-anchor="end" class="muted" font-size="15">20.7%</text><rect x="274.48" y="115" width="20.97" height="12" fill="#A3A6D3" clip-path="url(#left-bar)"/>
+<text x="376" y="233" text-anchor="end" class="muted" font-size="15">20.5%</text><rect x="275.10" y="115" width="20.83" height="12" fill="#A3A6D3" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="260" r="4" fill="#A3A6D3"/><text x="42" y="265" font-size="16">C</text>
-<text x="376" y="265" text-anchor="end" class="muted" font-size="15">6.0%</text><rect x="295.45" y="115" width="19.32" height="12" fill="#FF826B" clip-path="url(#left-bar)"/>
+<text x="376" y="265" text-anchor="end" class="muted" font-size="15">5.9%</text><rect x="295.93" y="115" width="19.19" height="12" fill="#FF826B" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="292" r="4" fill="#FF826B"/><text x="42" y="297" font-size="16">Astro</text>
-<text x="376" y="297" text-anchor="end" class="muted" font-size="15">5.5%</text><rect x="314.77" y="115" width="13.53" height="12" fill="#73A4D1" clip-path="url(#left-bar)"/>
+<text x="376" y="297" text-anchor="end" class="muted" font-size="15">5.5%</text><rect x="315.12" y="115" width="13.50" height="12" fill="#73A4D1" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="324" r="4" fill="#73A4D1"/><text x="42" y="329" font-size="16">Python</text>
-<text x="376" y="329" text-anchor="end" class="muted" font-size="15">3.8%</text><rect x="328.29" y="115" width="47.71" height="12" fill="#8496B4" clip-path="url(#left-bar)"/>
+<text x="376" y="329" text-anchor="end" class="muted" font-size="15">3.8%</text><rect x="328.62" y="115" width="47.38" height="12" fill="#8496B4" clip-path="url(#left-bar)"/>
 <circle cx="29" cy="356" r="4" fill="#8496B4"/><text x="42" y="361" font-size="16">Other</text>
-<text x="376" y="361" text-anchor="end" class="muted" font-size="15">13.6%</text><path d="M24 382H376" stroke="#29364C"/><text x="24" y="405" class="muted" font-size="11">By source size · forks counted separately below</text>
+<text x="376" y="361" text-anchor="end" class="muted" font-size="15">13.5%</text><path d="M24 382H376" stroke="#29364C"/><text x="24" y="405" class="muted" font-size="11">By source size · forks counted separately below</text>
 </svg>
 </g><g transform="translate(432 0) scale(1.02)"><svg xmlns="http://www.w3.org/2000/svg" width="400" height="424" viewBox="0 0 400 424" role="img" aria-labelledby="right-title">
 <title id="right-title">Commit activity by weekday and local time of day</title>
@@ -32,12 +32,12 @@
 <text x="24" y="33" class="accent eyebrow">FLOW / COMMIT RHYTHM</text>
 <text x="24" y="69" class="heading">When I ship</text>
 <text x="24" y="93" class="muted" font-size="13">Past 30 days · Europe/Berlin</text>
-<path d="M24 222H376M24 175H376M24 128H376" stroke="#29364C" stroke-dasharray="3 5"/><rect x="31" y="218.4" width="28" height="3.6" rx="5" fill="#818CF8"/>
-<text x="45" y="208.4" text-anchor="middle" class="muted" font-size="12">11</text>
+<path d="M24 222H376M24 175H376M24 128H376" stroke="#29364C" stroke-dasharray="3 5"/><rect x="31" y="219.1" width="28" height="2.9" rx="5" fill="#818CF8"/>
+<text x="45" y="209.1" text-anchor="middle" class="muted" font-size="12">9</text>
 <text x="45" y="247" text-anchor="middle" class="muted" font-size="12">Mon</text><rect x="81" y="205.8" width="28" height="16.2" rx="5" fill="#818CF8"/>
 <text x="95" y="195.8" text-anchor="middle" class="muted" font-size="12">50</text>
-<text x="95" y="247" text-anchor="middle" class="muted" font-size="12">Tue</text><rect x="131" y="214.6" width="28" height="7.4" rx="5" fill="#818CF8"/>
-<text x="145" y="204.6" text-anchor="middle" class="muted" font-size="12">23</text>
+<text x="95" y="247" text-anchor="middle" class="muted" font-size="12">Tue</text><rect x="131" y="211.3" width="28" height="10.7" rx="5" fill="#818CF8"/>
+<text x="145" y="201.3" text-anchor="middle" class="muted" font-size="12">33</text>
 <text x="145" y="247" text-anchor="middle" class="muted" font-size="12">Wed</text><rect x="181" y="186.1" width="28" height="35.9" rx="5" fill="#818CF8"/>
 <text x="195" y="176.1" text-anchor="middle" class="muted" font-size="12">111</text>
 <text x="195" y="247" text-anchor="middle" class="muted" font-size="12">Thu</text><rect x="231" y="132.0" width="28" height="90.0" rx="5" fill="#53E1C1"/>
@@ -46,6 +46,6 @@
 <text x="295" y="189.0" text-anchor="middle" class="muted" font-size="12">71</text>
 <text x="295" y="247" text-anchor="middle" class="muted" font-size="12">Sat</text><rect x="331" y="214.2" width="28" height="7.8" rx="5" fill="#818CF8"/>
 <text x="345" y="204.2" text-anchor="middle" class="muted" font-size="12">24</text>
-<text x="345" y="247" text-anchor="middle" class="muted" font-size="12">Sun</text><path d="M24 273H376" stroke="#29364C"/><text x="24" y="298" class="accent eyebrow">TIME OF DAY</text><text x="24" y="329" class="muted" font-size="14">Night</text><text x="184" y="329" text-anchor="end" font-size="14">95</text><text x="214" y="329" class="muted" font-size="14">Morning</text><text x="374" y="329" text-anchor="end" font-size="14">121</text><text x="24" y="361" class="muted" font-size="14">Afternoon</text><text x="184" y="361" text-anchor="end" font-size="14">266</text><text x="214" y="361" class="muted" font-size="14">Evening</text><text x="374" y="361" text-anchor="end" font-size="14">86</text><path d="M24 382H376" stroke="#29364C"/><text x="24" y="405" class="muted" font-size="11">Local commit times · daylight saving time included</text>
+<text x="345" y="247" text-anchor="middle" class="muted" font-size="12">Sun</text><path d="M24 273H376" stroke="#29364C"/><text x="24" y="298" class="accent eyebrow">TIME OF DAY</text><text x="24" y="329" class="muted" font-size="14">Night</text><text x="184" y="329" text-anchor="end" font-size="14">95</text><text x="214" y="329" class="muted" font-size="14">Morning</text><text x="374" y="329" text-anchor="end" font-size="14">126</text><text x="24" y="361" class="muted" font-size="14">Afternoon</text><text x="184" y="361" text-anchor="end" font-size="14">269</text><text x="214" y="361" class="muted" font-size="14">Evening</text><text x="374" y="361" text-anchor="end" font-size="14">86</text><path d="M24 382H376" stroke="#29364C"/><text x="24" y="405" class="muted" font-size="11">Local commit times · daylight saving time included</text>
 </svg>
 </g></svg>
