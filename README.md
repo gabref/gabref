@@ -69,58 +69,58 @@
 
 | Activity | Past 7 days | Past 30 days |
 | :--- | ---: | ---: |
-| Commits | 476 | 1,490 |
-| Active days | 6 | 23 |
-| Repositories | 4 | 14 |
-| Lines added | 102,035 | 674,220 |
-| Lines removed | 24,429 | 173,891 |
+| Commits | 439 | 1,511 |
+| Active days | 4 | 22 |
+| Repositories | 4 | 11 |
+| Lines added | 88,194 | 678,959 |
+| Lines removed | 19,952 | 175,497 |
 
-**Also in the past 30 days:** Pull requests opened: 7 · Reviews submitted: 0 · Issues opened: 0
+**Also in the past 30 days:** Pull requests opened: 3 · Reviews submitted: 0 · Issues opened: 0
 
 **Commit activity by day** · past 30 days · Europe/Berlin
 
 ```text
-Monday                        7  ░░░░░░░░░░░░░░░░░░░░   0.47%
-Tuesday                      47  █░░░░░░░░░░░░░░░░░░░   3.15%
-Wednesday                   156  ██░░░░░░░░░░░░░░░░░░  10.47%
-Thursday                    359  █████░░░░░░░░░░░░░░░  24.09%
-Friday                      349  █████░░░░░░░░░░░░░░░  23.42%
-Saturday                    495  ███████░░░░░░░░░░░░░  33.22%
-Sunday                       77  █░░░░░░░░░░░░░░░░░░░   5.17%
+Monday                        7  ░░░░░░░░░░░░░░░░░░░░   0.46%
+Tuesday                      47  █░░░░░░░░░░░░░░░░░░░   3.11%
+Wednesday                   156  ██░░░░░░░░░░░░░░░░░░  10.32%
+Thursday                    359  █████░░░░░░░░░░░░░░░  23.76%
+Friday                      344  █████░░░░░░░░░░░░░░░  22.77%
+Saturday                    521  ███████░░░░░░░░░░░░░  34.48%
+Sunday                       77  █░░░░░░░░░░░░░░░░░░░   5.10%
 ```
 
 **Commit activity by time of day** · past 30 days
 
 ```text
-Night (00:00–05:59)          346  █████░░░░░░░░░░░░░░░  23.22%
-Morning (06:00–11:59)        269  ████░░░░░░░░░░░░░░░░  18.05%
-Afternoon (12:00–17:59)      610  ████████░░░░░░░░░░░░  40.94%
-Evening (18:00–23:59)        265  ████░░░░░░░░░░░░░░░░  17.79%
+Night (00:00–05:59)          346  █████░░░░░░░░░░░░░░░  22.90%
+Morning (06:00–11:59)        267  ████░░░░░░░░░░░░░░░░  17.67%
+Afternoon (12:00–17:59)      624  ████████░░░░░░░░░░░░  41.30%
+Evening (18:00–23:59)        274  ████░░░░░░░░░░░░░░░░  18.13%
 ```
 
 **Languages across 110 repositories** · public + private · source size in bytes
 
 ```text
-Rust                   9,382,305  ██████░░░░░░░░░░░░░░  28.16%
-TypeScript             8,198,067  █████░░░░░░░░░░░░░░░  24.60%
-JavaScript             7,021,432  ████░░░░░░░░░░░░░░░░  21.07%
-C                      1,685,984  █░░░░░░░░░░░░░░░░░░░   5.06%
-Astro                  1,553,143  █░░░░░░░░░░░░░░░░░░░   4.66%
-Python                 1,423,116  █░░░░░░░░░░░░░░░░░░░   4.27%
-CSS                    1,195,453  █░░░░░░░░░░░░░░░░░░░   3.59%
-HTML                     794,980  ░░░░░░░░░░░░░░░░░░░░   2.39%
-Other                  2,066,938  █░░░░░░░░░░░░░░░░░░░   6.20%
+Rust                   9,382,305  ██████░░░░░░░░░░░░░░  27.96%
+TypeScript             8,355,486  █████░░░░░░░░░░░░░░░  24.90%
+JavaScript             7,086,674  ████░░░░░░░░░░░░░░░░  21.12%
+C                      1,685,984  █░░░░░░░░░░░░░░░░░░░   5.02%
+Astro                  1,553,143  █░░░░░░░░░░░░░░░░░░░   4.63%
+Python                 1,423,116  █░░░░░░░░░░░░░░░░░░░   4.24%
+CSS                    1,207,819  █░░░░░░░░░░░░░░░░░░░   3.60%
+HTML                     794,980  ░░░░░░░░░░░░░░░░░░░░   2.37%
+Other                  2,066,938  █░░░░░░░░░░░░░░░░░░░   6.16%
 ```
 
 **Repository coverage:** 52 public + 58 private owned, non-fork repositories.
 
-**Private contributions reported by GitHub:** 675 (includes contribution types beyond commits; not added to the commit total).
+**Private contributions reported by GitHub:** 667 (includes contribution types beyond commits; not added to the commit total).
 
 **PR outcomes** · for PRs opened in the past 30 days
 
 | Open | Merged | Closed without merge |
 | ---: | ---: | ---: |
-| 0 | 7 | 0 |
+| 0 | 3 | 0 |
 
 **Commit streaks within the last 30 local dates:** current 4 days · longest 7 days.
 
@@ -141,20 +141,20 @@ Other                  2,066,938  █░░░░░░░░░░░░░░�
 
 | Authored fork commits | Lines added | Lines removed | PRs opened involving forks |
 | ---: | ---: | ---: | ---: |
-| 52 | 5,776 | 2,311 | 7 |
+| 47 | 5,368 | 2,240 | 3 |
 
 **Languages in fork contributions** · changed lines by file type
 
 ```text
-YAML                      2,297  ██████░░░░░░░░░░░░░░  28.40%
-Rust                      1,817  ████░░░░░░░░░░░░░░░░  22.47%
-Swift                     1,425  ████░░░░░░░░░░░░░░░░  17.62%
-TOML                        834  ██░░░░░░░░░░░░░░░░░░  10.31%
-Kotlin                      749  ██░░░░░░░░░░░░░░░░░░   9.26%
-Documentation               552  █░░░░░░░░░░░░░░░░░░░   6.83%
-Python                      366  █░░░░░░░░░░░░░░░░░░░   4.53%
-JSON                         29  ░░░░░░░░░░░░░░░░░░░░   0.36%
-XML                          18  ░░░░░░░░░░░░░░░░░░░░   0.22%
+YAML                      2,225  ██████░░░░░░░░░░░░░░  29.25%
+Rust                      1,631  ████░░░░░░░░░░░░░░░░  21.44%
+Swift                     1,342  ████░░░░░░░░░░░░░░░░  17.64%
+TOML                        828  ██░░░░░░░░░░░░░░░░░░  10.88%
+Kotlin                      749  ██░░░░░░░░░░░░░░░░░░   9.84%
+Documentation               426  █░░░░░░░░░░░░░░░░░░░   5.60%
+Python                      366  █░░░░░░░░░░░░░░░░░░░   4.81%
+JSON                         23  ░░░░░░░░░░░░░░░░░░░░   0.30%
+XML                          18  ░░░░░░░░░░░░░░░░░░░░   0.24%
 ```
 
 </details>
@@ -166,5 +166,5 @@ Activity covers my authored commits on default branches, owned fork branches, an
 
 </details>
 
-Updated on 2026-12-12 UTC · Generated by [my own automation](.github/readme-stats)
+Updated on 2026-12-13 UTC · Generated by [my own automation](.github/readme-stats)
 <!--END_SECTION:github-stats-->
