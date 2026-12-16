@@ -69,11 +69,11 @@
 
 | Activity | Past 7 days | Past 30 days |
 | :--- | ---: | ---: |
-| Commits | 430 | 1,515 |
+| Commits | 334 | 1,515 |
 | Active days | 5 | 22 |
-| Repositories | 5 | 12 |
-| Lines added | 85,202 | 675,781 |
-| Lines removed | 19,430 | 175,489 |
+| Repositories | 4 | 12 |
+| Lines added | 42,978 | 675,781 |
+| Lines removed | 12,875 | 175,489 |
 
 **Also in the past 30 days:** Pull requests opened: 3 · Reviews submitted: 0 · Issues opened: 0
 
